@@ -18,7 +18,9 @@ Created because constant reminders help fight procrastination and make me (and h
 ```
 
 ### Option 2: direct install from git (after you push)
-cargo install --git https://github.com/endingofourlife/adhd-reminder.git
+```bash
+  cargo install --git https://github.com/endingofourlife/adhd-reminder.git
+```
 
 ## Usage
 ```bash
