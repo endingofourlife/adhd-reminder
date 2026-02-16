@@ -12,13 +12,13 @@ Created because constant reminders help fight procrastination and make me (and h
 ## Installation
 ### Option 1: from source
 ```bash
-  git clone https://github.com/yourusername/reminder.git
+  git clone https://github.com/endingofourlife/adhd-reminder.git
   cd reminder
   cargo install --path .
 ```
 
 ### Option 2: direct install from git (after you push)
-cargo install --git https://github.com/yourusername/reminder.git
+cargo install --git https://github.com/endingofourlife/adhd-reminder.git
 
 ## Usage
 ```bash
